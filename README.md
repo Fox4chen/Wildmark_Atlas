@@ -37,7 +37,11 @@
 
 请在 Issues 里写明地图、物种、毛色、语言和版本，并附上游戏内对照截图。请遮住账号和个人信息，不要上传存档。
 
-本项目由玩家独立制作，与游戏开发商、发行商及 Steam 无隶属或背书关系。数据可能随游戏更新变化，出钻体重仅供参考。游戏名称、标识、模型、贴图和音频等归相应权利人所有。此说明不授予再分发许可。
+### 免责声明
+
+本图鉴是玩家独立制作的非官方工具，与 Expansive Worlds、Avalanche Studios Group 和 Valve 无隶属关系，未获其官方背书。游戏名称、商标、标识、模型、贴图及音频等归相应权利人所有。本仓库不授予第三方素材的再分发或商用许可。
+
+图鉴数据和三维预览仅供游戏内参考，可能与当前游戏版本或实际存档存在差异。饮水时间、毛色概率及出钻体重不代表结果保证。若发现数据错误或涉及权利问题，请通过 Issues 提供相关页面和说明，请勿公开个人信息或存档。
 
 ---
 
@@ -77,4 +81,8 @@ Spotted a red fox with a white-tipped tail? Search for Red Fox, switch coats and
 
 Open an issue with the reserve, species, coat, language, app version and an in-game screenshot. Hide personal details and leave out save files.
 
-Wildmark Atlas is a fan project. It is not affiliated with or endorsed by the game's developer, publisher or Steam. Game updates may change the data. Diamond weight estimates are indicative only. Game names, logos, models, textures and audio belong to their respective owners. This notice grants no redistribution rights.
+### Disclaimer
+
+This is an independent, unofficial fan project. It is not affiliated with or endorsed by Expansive Worlds, Avalanche Studios Group or Valve. Game names, trademarks, logos, models, textures and audio belong to their respective rights holders. This repository grants no permission to redistribute or commercially use third-party assets.
+
+Data and 3D previews are for in-game reference only. Results may vary by game version and save. Drink times, coat probabilities and estimated diamond weights are not guarantees. For corrections or rights concerns, open an issue with the affected page and a brief description. Please keep personal information and save files private.
