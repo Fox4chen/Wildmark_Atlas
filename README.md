@@ -1,4 +1,4 @@
-# Wildmark Atlas · 荒野印记 v1.0.1
+# Wildmark Atlas · 荒野印记 v1.0.7
 
 **《猎人：荒野的召唤》非官方 3D 全物种图鉴**  
 [简体中文](#zh) · [English](#en)
@@ -28,10 +28,10 @@
 
 | 版本 | 文件 | 用法 |
 | --- | --- | --- |
-| 离线网页 | [`Atlas_Offline_v1_0_1.html`](https://github.com/Fox4chen/Wildmark_Atlas/releases/download/v1.0.1/Atlas_Offline_v1_0_1.html) | 下载完整文件，用支持 WebGL 的现代浏览器打开。 |
-| Windows 浮窗 | [`Atlas_Float_v1_0_1.exe`](https://github.com/Fox4chen/Wildmark_Atlas/releases/download/v1.0.1/Atlas_Float_v1_0_1.exe) | 在 Windows 上启动，按需在设置中调整快捷键和透明度。 |
-| 安卓应用 | [`Atlas_Android_v1_0_1.apk`](https://github.com/Fox4chen/Wildmark_Atlas/releases/download/v1.0.1/Atlas_Android_v1_0_1.apk) | 在安卓设备上安装。请核对文件来源和系统提示。 |
-| GitHub Pages | [`Atlas_GitHub_Pages.zip`](https://github.com/Fox4chen/Wildmark_Atlas/releases/download/v1.0.1/Atlas_GitHub_Pages.zip) | 供维护者部署。解压后一起保留 `index.html`、`assets/` 和 `.nojekyll`，通过静态网站访问。 |
+| 离线网页 | [`Atlas_Offline_v1_0_7.html`](https://github.com/Fox4chen/Wildmark_Atlas/releases/download/v1.0.7/Atlas_Offline_v1_0_7.html) | 下载完整文件，用支持 WebGL 的现代浏览器打开。 |
+| Windows 浮窗 | [`Atlas_Float_v1_0_7.exe`](https://github.com/Fox4chen/Wildmark_Atlas/releases/download/v1.0.7/Atlas_Float_v1_0_7.exe) | 在 Windows 上启动，按需在设置中调整快捷键和透明度。 |
+| 安卓应用 | [`Atlas_Android_v1_0_7.apk`](https://github.com/Fox4chen/Wildmark_Atlas/releases/download/v1.0.7/Atlas_Android_v1_0_7.apk) | 在安卓设备上安装。请核对文件来源和系统提示。 |
+| GitHub Pages | [`Atlas_GitHub_Pages.zip`](https://github.com/Fox4chen/Wildmark_Atlas/releases/download/v1.0.7/Atlas_GitHub_Pages.zip) | 供维护者部署。解压后一起保留 `index.html`、`assets/` 和 `.nojekyll`，通过静态网站访问。 |
 
 ### 有数据不对？
 
@@ -72,10 +72,10 @@ Spotted a red fox with a white-tipped tail? Search for Red Fox, switch coats and
 
 | Edition | File | Getting started |
 | --- | --- | --- |
-| Offline web | [`Atlas_Offline_v1_0_1.html`](https://github.com/Fox4chen/Wildmark_Atlas/releases/download/v1.0.1/Atlas_Offline_v1_0_1.html) | Download the entire file and open it in a modern browser with WebGL. |
-| Windows overlay | [`Atlas_Float_v1_0_1.exe`](https://github.com/Fox4chen/Wildmark_Atlas/releases/download/v1.0.1/Atlas_Float_v1_0_1.exe) | Launch on Windows and customize shortcuts and opacity in Settings. |
-| Android | [`Atlas_Android_v1_0_1.apk`](https://github.com/Fox4chen/Wildmark_Atlas/releases/download/v1.0.1/Atlas_Android_v1_0_1.apk) | Verify the source and follow your device's installation prompts. |
-| GitHub Pages | [`Atlas_GitHub_Pages.zip`](https://github.com/Fox4chen/Wildmark_Atlas/releases/download/v1.0.1/Atlas_GitHub_Pages.zip) | For maintainers. Extract the archive and serve `index.html`, `assets/` and `.nojekyll` together on a static host. |
+| Offline web | [`Atlas_Offline_v1_0_7.html`](https://github.com/Fox4chen/Wildmark_Atlas/releases/download/v1.0.7/Atlas_Offline_v1_0_7.html) | Download the entire file and open it in a modern browser with WebGL. |
+| Windows overlay | [`Atlas_Float_v1_0_7.exe`](https://github.com/Fox4chen/Wildmark_Atlas/releases/download/v1.0.7/Atlas_Float_v1_0_7.exe) | Launch on Windows and customize shortcuts and opacity in Settings. |
+| Android | [`Atlas_Android_v1_0_7.apk`](https://github.com/Fox4chen/Wildmark_Atlas/releases/download/v1.0.7/Atlas_Android_v1_0_7.apk) | Verify the source and follow your device's installation prompts. |
+| GitHub Pages | [`Atlas_GitHub_Pages.zip`](https://github.com/Fox4chen/Wildmark_Atlas/releases/download/v1.0.7/Atlas_GitHub_Pages.zip) | For maintainers. Extract the archive and serve `index.html`, `assets/` and `.nojekyll` together on a static host. |
 
 ### Report a correction
 
